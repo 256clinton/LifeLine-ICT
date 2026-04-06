@@ -129,4 +129,14 @@ def downgrade() -> None:
     op.drop_index(op.f('ix_locations_id'), table_name='locations')
     op.drop_index('idx_locations_geom', table_name='locations', postgresql_using='gist')
     op.drop_table('locations')
+
+    -- V1__create_users_table.sql
+CREATE TABLE users (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL UNIQUE,
+    password_hash VARCHAR(255) NOT NULL,
+    role VARCHAR(50) DEFAULT 'donor',
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
     # ### end Alembic commands ###
