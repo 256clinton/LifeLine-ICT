@@ -127,3 +127,22 @@ MIT, Apache
 ## Maintainers
 
 Muwanga Erasto Kosea, Ouma Ronald
+
+
+
+# Before
+## Instalation
+Follow these steps to setup the project.
+
+Make sure all depencies are installed.
+
+Update the configration file as needed.
+
+
+# After
+## Installation
+Follow these steps to setup the project.
+
+Make sure all dependencies are installed.
+
+Update the configuration file as needed.
